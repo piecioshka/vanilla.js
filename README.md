@@ -1,12 +1,13 @@
-# vanilla.js
+# vanilla-javascript
 
-[![node version](https://img.shields.io/node/v/vanilla-javascript.svg)](https://www.npmjs.com/package/vanilla-javascript)
 [![npm version](https://badge.fury.io/js/vanilla-javascript.svg)](https://badge.fury.io/js/vanilla-javascript)
 [![downloads count](https://img.shields.io/npm/dt/vanilla-javascript.svg)](https://www.npmjs.com/package/vanilla-javascript)
 [![size](https://packagephobia.com/badge?p=vanilla-javascript)](https://packagephobia.com/result?p=vanilla-javascript)
 [![license](https://img.shields.io/npm/l/vanilla-javascript.svg)](https://piecioshka.mit-license.org)
 
 🌴 The most famous JavaScript framework.
+
+Inspired by the joke at [vanilla-js.com](http://vanilla-js.com).
 
 ## Usage
 
@@ -28,4 +29,4 @@ import 'vanilla-javascript';
 
 ## License
 
-[The MIT License](https://piecioshka.mit-license.org) @ 2013
+[The MIT License](https://piecioshka.mit-license.org) @ 2026

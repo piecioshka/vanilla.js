@@ -12,12 +12,10 @@
         "type": "git",
         "url": "git+ssh://git@github.com/piecioshka/vanilla.js.git"
     },
-    "engines": {
-        "node": ">=0.0.1"
-    },
     "files": [
         "vanilla.js",
         "README.md",
+        "LICENSE",
         "package.json"
     ],
     "keywords": [
